@@ -13,9 +13,8 @@ Công cụ triển khai và vận hành **Moodle Learning Management System trê
 
 **Moodle small public:** [https://d1cnnw3mivc0q5.cloudfront.net](https://d1cnnw3mivc0q5.cloudfront.net)
 
-**Moodle medium public:** [https://www.moodle-cloud-distribution.mywire.org](https://www.moodle-cloud-distribution.mywire.org) — [vận hành và nghiệm thu medium Sydney](docs/21-medium-sydney.md). URL CloudFront cũ giữ lại và chuyển hướng sang tên miền.
+**Moodle medium public:** [https://www.moodle-cloud-distribution.mywire.org](https://www.moodle-cloud-distribution.mywire.org) 
 
-Mở trực tiếp bằng trình duyệt, không cần localhost hoặc SSM tunnel. Sử dụng tài khoản được nhóm bàn giao qua kênh riêng; mật khẩu không được công bố trong README.
 
 Hai demo Sydney hiện dùng chung ba username **`admin`**, **`teacher`**, **`student`** và mật khẩu tương ứng. Đã kiểm tra cả sáu lượt đăng nhập HTTPS; mỗi site giữ khóa học, dữ liệu và phiên đăng nhập riêng.
 
@@ -38,7 +37,7 @@ Medium có policy tự mở rộng **2–3 app**, đã quan sát chu kỳ **2→
 | Truy cập | SSM mặc định; addon CloudFront cho URL public | ALB HTTPS/ACM; CloudFront là tùy chọn lab |
 | Terraform state | Local, tách project/environment | S3 backend, versioning và lockfile |
 
-Lab Sydney dùng tên miền Dynu với HTTPS/ACM trực tiếp tại ALB, hai app private và runner riêng; URL CloudFront cũ chuyển hướng sang tên miền. Small có một điểm lỗi duy nhất; medium vẫn có các điểm lỗi đơn ở database, cache và NAT. Xem [thiết kế kiến trúc](docs/02-architecture.md) và [cấu hình live](docs/21-medium-sydney.md).
+Lab Sydney dùng tên miền Dynu với HTTPS/ACM trực tiếp tại ALB, hai app private và runner riêng; URL CloudFront cũ chuyển hướng sang tên miền. Xem [thiết kế kiến trúc](docs/02-architecture.md) và [cấu hình live](docs/21-medium-sydney.md).
 
 ## Tính năng
 
@@ -367,6 +366,3 @@ Backup và xác minh dữ liệu cần giữ trước khi review saved destroy p
 
 Không chỉ dựa vào timer active hoặc HTTP 200. Backup mới không tự được coi đã restore-test; budget không tự dừng tài nguyên. [Vận hành](docs/05-operations.md), [chi phí và demo](docs/07-report-and-cost.md).
 
-**Bàn giao 15/11:** Quân nhận vận hành, giữ demo đến hết **30/11/2026 (UTC+7)**. Người dùng chọn chốt riêng billing account Sydney: **35,31 USD trước credit**, ròng làm tròn **0,00 USD** đến hết 14/11 UTC (Estimated). Giữ nguyên toàn bộ cấu hình đến cuối lịch giữ được dự toán cơ bản **192,74 USD** trước credit/thuế và khoản chưa tính. [Biên bản, inventory và lịch review cleanup](docs/28-cost-and-handover.md).
-
-**Đã chốt dự án theo yêu cầu người dùng ngày 15/11/2026.** Giữ nguyên kết quả và giới hạn đã ghi nhận để làm báo cáo; Quân tự kiểm tra GUI và tự xóa tài nguyên khi cần. Không triển khai cơ chế tự xóa theo ngưỡng 150 USD hoặc lịch cleanup tự động. [Phạm vi bản chốt](docs/29-project-freeze.md).
