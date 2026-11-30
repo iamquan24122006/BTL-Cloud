@@ -13,8 +13,16 @@ Công cụ triển khai và vận hành **Moodle Learning Management System trê
 
 **Moodle small public:** [https://d1cnnw3mivc0q5.cloudfront.net](https://d1cnnw3mivc0q5.cloudfront.net)
 
-**Moodle medium public:** [https://www.moodle-cloud-distribution.mywire.org](https://www.moodle-cloud-distribution.mywire.org) 
+**Moodle medium public:** [https://www.moodle-cloud-distribution.mywire.org](https://www.moodle-cloud-distribution.mywire.org)
 
+Các khóa học demo cho phép **Guest (khách)** đọc bài giảng, bản xem quiz, đề kiểm tra và đáp án **không cần tài khoản**:
+
+| Khóa học | Small | Medium |
+|---|---|---|
+| Nhập môn Điện toán đám mây và AWS | [Xem khóa học](https://d1cnnw3mivc0q5.cloudfront.net/course/view.php?id=6) | [Xem khóa học](https://www.moodle-cloud-distribution.mywire.org/course/view.php?id=7) |
+| Vận hành Moodle trên AWS: mở rộng, sao lưu và chi phí | [Xem khóa học](https://d1cnnw3mivc0q5.cloudfront.net/course/view.php?id=7) | [Xem khóa học](https://www.moodle-cloud-distribution.mywire.org/course/view.php?id=8) |
+
+Để làm quiz, nộp bài và lưu điểm, đăng nhập bằng tài khoản sinh viên.
 
 Hai demo Sydney hiện dùng chung ba username **`admin`**, **`teacher`**, **`student`** và mật khẩu tương ứng. Đã kiểm tra cả sáu lượt đăng nhập HTTPS; mỗi site giữ khóa học, dữ liệu và phiên đăng nhập riêng.
 
