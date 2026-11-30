@@ -11,9 +11,9 @@ Công cụ triển khai và vận hành **Moodle Learning Management System trê
 
 ## Truy cập demo
 
-**Moodle small public:** [https://d1cnnw3mivc0q5.cloudfront.net](https://d1cnnw3mivc0q5.cloudfront.net)
+**Moodle small public:** [https://d1cnnw3mivc0q5.cloudfront.net](https://d1cnnw3mivc0q5.cloudfront.net/course)
 
-**Moodle medium public:** [https://www.moodle-cloud-distribution.mywire.org](https://www.moodle-cloud-distribution.mywire.org)
+**Moodle medium public:** [https://www.moodle-cloud-distribution.mywire.org](https://www.moodle-cloud-distribution.mywire.org/course)
 
 Các khóa học demo cho phép **Guest (khách)** đọc bài giảng, bản xem quiz, đề kiểm tra và đáp án **không cần tài khoản**:
 
