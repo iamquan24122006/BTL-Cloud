@@ -14,7 +14,7 @@ Công cụ triển khai và vận hành **Moodle Learning Management System trê
 **Moodle small public:** [https://d1cnnw3mivc0q5.cloudfront.net](https://d1cnnw3mivc0q5.cloudfront.net)
 
 **Moodle medium public:** [https://www.moodle-cloud-distribution.mywire.org](https://www.moodle-cloud-distribution.mywire.org) 
-Mở trực tiếp bằng trình duyệt, không cần localhost hoặc SSM tunnel. Sử dụng tài khoản được nhóm bàn giao qua kênh riêng; mật khẩu không được công bố trong README.
+
 
 Hai demo Sydney hiện dùng chung ba username **`admin`**, **`teacher`**, **`student`** và mật khẩu tương ứng. Đã kiểm tra cả sáu lượt đăng nhập HTTPS; mỗi site giữ khóa học, dữ liệu và phiên đăng nhập riêng.
 
